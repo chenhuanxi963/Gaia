@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Project: HiveMind",
+    "parents": [
+      "Palworld",
+      "TheForest",
+      "Grounded"
+    ],
+    "concept": "微观世界生存+AI同伴工厂+昆虫生态系统——你被缩小丢进后院，驯服昆虫为你建造、战斗、自动化生产。",
+    "novel_genes": [
+      "insect_taming",
+      "micro_perspective_survival",
+      "swarm_ai",
+      "ecosystem_manipulation",
+      "pheromone_comms"
+    ]
+  },
+  {
+    "name": "Project: SoulForge",
+    "parents": [
+      "Sifu",
+      "BlackMythWukong",
+      "GreenHell"
+    ],
+    "concept": "武侠Roguelite生存——每次死亡变老但保留武功，在随机江湖中生存修炼复仇。身体是消耗品，武学永存。",
+    "novel_genes": [
+      "wuxia_roguelite",
+      "aging_survival",
+      "body_decay",
+      "lineage_system",
+      "biome_martial_world"
+    ]
+  },
+  {
+    "name": "Project: VoidSail",
+    "parents": [
+      "Raft",
+      "Valheim",
+      "Icarus"
+    ],
+    "concept": "宇宙漂流生存——驾驶太空废船穿越星系，回收科技，零重力建造，每次跃迁=新星系+新威胁。",
+    "novel_genes": [
+      "space_drifting",
+      "zero_g_building",
+      "wormhole_progression",
+      "alien_ecosystem",
+      "ship_evolution"
+    ]
+  },
+  {
+    "name": "Project: EchoChamber",
+    "parents": [
+      "ItTakesTwo",
+      "ChainedTogether",
+      "Unspottable"
+    ],
+    "concept": "4人非对称合作逃脱——2人在真实世界，2人在镜像世界。仅靠语音描述+镜像配合解谜。信息不对等是核心。",
+    "novel_genes": [
+      "asymmetric_info",
+      "mirror_world",
+      "voice_only",
+      "dual_reality_puzzle",
+      "trust_mechanics"
+    ]
+  },
+  {
+    "name": "Project: Genesis",
+    "parents": [
+      "Enshrouded",
+      "Palworld",
+      "BlackMythWukong"
+    ],
+    "concept": "神话基建RPG——你是创世神而非英雄。从混沌造山开河、种生命。造物自主演化文明，你通过降神影响他们。",
+    "novel_genes": [
+      "god_simulation",
+      "world_sculpting",
+      "emergent_civilization",
+      "avatar_possession",
+      "procedural_culture"
+    ]
+  }
+]
